@@ -1,0 +1,2 @@
+[*.cs]
+dotnet_diagnostic.UAL0013.severity = none

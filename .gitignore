@@ -1,0 +1,6 @@
+# Ignore specific files
+
+# Ignore entire folders (end with a slash)
+
+# Ignore all files with a specific extension
+*.meta

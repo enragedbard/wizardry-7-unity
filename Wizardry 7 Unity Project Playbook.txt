@@ -1,0 +1,23 @@
+Wizardry 7 Unity Project Playbook
+
+The project: decompile Wizardry 7 to learn how the code is put together, then
+write a C#/Unity passthrough version that runs Wizardry 7 via the game's original files, 
+similar to Daggerfall Unity.  The user provides their own copy of Wizardry 7, and none of the original assets 
+should be included in the final product.
+
+I've already decompiled it, and have Python scripts that show the byte offsets that got me to 
+the data.  These are provided in a folder named, "Decompiling Scripts."
+The decompiled assets are also provided, showing how everything in the game looks, and what all the 
+datafiles mean, in a folder named, "Extracted Data."
+
+I've also provided screenshots detailing how the original game looks, to clear up any confusion, in a folder named,
+"Guiding Screenshots."
+
+I would like thie Wizardry 7 Unity to be as close to the original game in look and feel as possible, but I will possibly update
+this if significant bugs become apparant or quality of life features become obvious.
+
+Additional notes:
+-- Opening screen should ask for the location of the user's copy of Wizardry 7, and should also include an in-app mod manager and 
+quality of life settings, similar to Daggerfall Unity.  I intend to make this game moddable, but the nuances of this can be fleshed out later.
+-- Default controls should be W-A-S-D movement, with arrow keys also available.  Hotkeys should be natively configurable.
+The control .cs script has actually already been written, but can be modified. It is named, "Wiz7InputManager.cs."
